@@ -1,0 +1,114 @@
+/* Fondo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f2ff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor central */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #004080;
+    margin-bottom: 20px;
+}
+
+/* Campos de texto */
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    transition: border 0.3s ease;
+}
+
+input:focus {
+    border-color: #3399ff;
+    outline: none;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #3399ff;
+    color: white;
+}
+
+/* Filas con hover */
+tr:hover {
+    background-color: #f2f9ff;
+}
+
+/* Botones generales */
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Botón agregar */
+button.agregar {
+    background-color: #28a745;
+}
+button.agregar:hover {
+    background-color: #218838;
+}
+
+/* Botón editar */
+button.editar {
+    background-color: #007bff;
+}
+button.editar:hover {
+    background-color: #0056b3;
+}
+
+/* Botón eliminar */
+button.eliminar {
+    background-color: #dc3545;
+}
+button.eliminar:hover {
+    background-color: #a71d2a;
+}
+
+/* Botón guardar */
+button.guardar {
+    background-color: #ffc107;
+    color: black;
+}
+button.guardar:hover {
+    background-color: #e0a800;
+}
+
+/* Estado deshabilitado */
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

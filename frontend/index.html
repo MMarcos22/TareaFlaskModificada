@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Estudiantes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestión de Estudiantes</h1>
+
+        <form id="form-estudiante">
+            <input type="hidden" id="edit-id" value="">
+            <div class="row">
+                <input type="text" id="nombre" placeholder="Nombre" required>
+                <input type="text" id="apellidos" placeholder="Apellidos" required>
+            </div>
+            <div class="row">
+                <input type="number" id="edad" placeholder="Edad" required>
+                <input type="text" id="carrera" placeholder="Carrera" required>
+            </div>
+            <div class="row">
+                <input type="text" id="universidad" placeholder="Universidad" required>
+                <!-- Botón que cambia de agregar a guardar -->
+                <button type="submit" id="submit-btn" class="agregar">Agregar</button>
+            </div>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Apellidos</th>
+                    <th>Edad</th>
+                    <th>Carrera</th>
+                    <th>Universidad</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-estudiantes"></tbody>
+        </table>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
